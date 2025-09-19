@@ -1,0 +1,14 @@
+version: "1"
+context:
+  active-host: "kr982.us1.dbt.com"
+  active-project: "70471823482217"
+projects:
+  - project-name: "Analytics"
+    project-id: "70471823482217"
+    account-name: "Cerchilo"
+    account-id: "70471823472650"
+    account-host: "kr982.us1.dbt.com"
+    token-name: "cloud-cli-4700"
+    token-value: "dbtu_zW5mzP8fA4IahXs_-8rLuQVMq6F1hyMTx8BSRKls6hM_CrHVws"
+
+

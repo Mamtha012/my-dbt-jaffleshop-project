@@ -1,0 +1,48 @@
+version: 2
+
+sources:
+  - name: movieslens
+    description: a clone of a snowflake database application
+    database: MOVIELENS  
+    schema: RAW  
+    tables:
+      - name: raw_movies
+        description: raw raw_movies data
+        columns:
+          - name: movieId
+            description: Primary key for movies.
+            tests:
+              - unique
+              - not_null
+      - name: raw_ratings
+        description: table for raw_ratings data
+        columns: 
+          - name: userId
+            tests:
+              - not_null
+      - name: raw_tags
+        description: table for raw_tags data
+        columns: 
+          - name: userId
+            tests:
+              - not_null        
+      - name: raw_genome_scores
+        description: table for raw_genome_scores data
+        columns: 
+          - name: relevance
+            tests:
+              - not_null    
+      - name: raw_genome_tags
+        description: table for raw_genome_tags data
+        columns: 
+          - name: tagId
+            tests:
+              - unique
+              - not_null    
+      - name: raw_links
+        description: table for raw_links data
+        columns: 
+          - name: movieId
+            tests:
+              - unique
+              - not_null           
